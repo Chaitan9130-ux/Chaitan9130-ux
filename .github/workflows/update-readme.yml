@@ -1,0 +1,37 @@
+name: Update GitHub Profile README Cards
+
+on:
+  schedule:
+    - cron: "30 2 * * *" # 08:00 AM IST daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch GitHub contributions
+        run: python scripts/fetch_contributions.py
+
+      - name: Render animated SVG cards
+        run: python scripts/render_readme_cards.py
+
+      - name: Commit updated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/contributions.json cards/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh README SVG cards"
+            git push
+          fi
