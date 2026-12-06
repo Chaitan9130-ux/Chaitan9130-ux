@@ -1,112 +1,69 @@
 {
   "username": "Chaitan9130-ux",
-  "updated_at": "2026-12-05T12:23:47Z",
-  "total_contributions": 7,
-  "active_days": 2,
-  "current_streak": 0,
-  "longest_streak": 1,
-  "busiest_day": {
-    "date": "2026-10-22",
-    "count": 6
+  "updated_at": "2026-12-06T10:38:07Z",
+  "total_contributions": 20,
+  "active_days": 3,
+  "current_streak": {
+    "length": 1
+  },
+  "longest_streak": {
+    "length": 1
+  },
+  "best_day": {
+    "date": "2026-12-05",
+    "count": 13
   },
   "monthly": [
     {
       "month": "2026-01",
-      "label": "Jan",
-      "count": 0
+      "total": 0
     },
     {
       "month": "2026-02",
-      "label": "Feb",
-      "count": 0
+      "total": 0
     },
     {
       "month": "2026-03",
-      "label": "Mar",
-      "count": 0
+      "total": 0
     },
     {
       "month": "2026-04",
-      "label": "Apr",
-      "count": 0
+      "total": 0
     },
     {
       "month": "2026-05",
-      "label": "May",
-      "count": 1
+      "total": 1
     },
     {
       "month": "2026-06",
-      "label": "Jun",
-      "count": 0
+      "total": 0
     },
     {
       "month": "2026-07",
-      "label": "Jul",
-      "count": 0
+      "total": 0
     },
     {
       "month": "2026-08",
-      "label": "Aug",
-      "count": 0
+      "total": 0
     },
     {
       "month": "2026-09",
-      "label": "Sep",
-      "count": 0
+      "total": 0
     },
     {
       "month": "2026-10",
-      "label": "Oct",
-      "count": 6
+      "total": 6
     },
     {
       "month": "2026-11",
-      "label": "Nov",
-      "count": 0
+      "total": 0
     },
     {
       "month": "2026-12",
-      "label": "Dec",
-      "count": 0
+      "total": 13
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-01",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-06",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-07",
       "level": 0,
@@ -844,7 +801,7 @@
     },
     {
       "date": "2026-05-03",
-      "level": 4,
+      "level": 1,
       "count": 1
     },
     {
@@ -1704,7 +1661,7 @@
     },
     {
       "date": "2026-10-22",
-      "level": 4,
+      "level": 2,
       "count": 6
     },
     {
@@ -1924,26 +1881,13 @@
     },
     {
       "date": "2026-12-05",
-      "level": 0,
-      "count": 0
-    }
-  ],
-  "repos": [
-    {
-      "name": "ai-troubleshooting-assistant-Chat-bot",
-      "description": "Gemini-powered AI troubleshooting chatbot for L1/L2 support",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "url": "https://github.com/Chaitan9130-ux/ai-troubleshooting-assistant-Chat-bot"
+      "level": 4,
+      "count": 13
     },
     {
-      "name": "ai-troubleshooting-assistant",
-      "description": "L1/L2 support prototype with TF-IDF retrieval, simulated runbooks, source-backed guidance, and Streamlit.",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "url": "https://github.com/Chaitan9130-ux/ai-troubleshooting-assistant"
+      "date": "2026-12-06",
+      "level": 0,
+      "count": 0
     }
   ]
 }
