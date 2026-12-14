@@ -164,23 +164,23 @@ def hero():
 <rect width="{W}" height="{h}" rx="14" fill="{PAPER}"/>
 <g class="f" {d(0)}>
   <rect class="live" x="48" y="49" width="8" height="8" rx="2" fill="{TECH}"/>
-  <text x="66" y="57" font-family="{MONO}" font-size="12" letter-spacing="1" fill="{MUTED}">PYTHON &amp; AI/ML DEVELOPER · MCA '26</text>
+  <text x="66" y="57" font-family="{MONO}" font-size="12" letter-spacing="1" fill="{MUTED}">BUILDING AI &amp; LOCAL LLM TOOLS</text>
 </g>
-<text class="r" {d(0.15)} x="44" y="182" font-family="{SERIF}" font-size="108" letter-spacing="-2.5" fill="{INK}">Chaitanya</text>
-<text class="r" {d(0.3)} x="44" y="282" font-family="{SERIF}" font-style="italic" font-size="108" letter-spacing="-2.5" fill="url(#shine)">Harinkhede</text>
+<text class="r" {d(0.15)} x="44" y="176" font-family="{SERIF}" font-size="92" letter-spacing="-2" fill="{INK}">Chaitanya</text>
+<text class="r" {d(0.3)} x="44" y="266" font-family="{SERIF}" font-style="italic" font-size="92" letter-spacing="-2" fill="url(#shine)">Harinkhede</text>
 <g class="r" {d(0.55)}>
-  {text_lines(48, 332, ["I build offline LLM, OCR & Streamlit apps,", "backed by 3+ years in MIS & data reporting."], 27, f'font-family="{SANS}" font-size="18" fill="{INK_SOFT}"')}
+  {text_lines(48, 322, ["I build offline LLM apps, TF-IDF assistants,", "and local-first Python & Streamlit tools."], 27, f'font-family="{SANS}" font-size="18" fill="{INK_SOFT}"')}
 </g>
 <g class="f" {d(0.8)}>
-  <text x="48" y="396" font-family="{MONO}" font-size="13" fill="{INK}">linkedin.com/in/chaitanya-harinkhed</text>
-  <text class="nu" x="344" y="396" font-family="{MONO}" font-size="13" fill="{TECH}">&#8599;</text>
+  <text x="48" y="396" font-family="{MONO}" font-size="13" fill="{INK}">github.com/Chaitan9130-ux</text>
+  <text class="nu" x="256" y="396" font-family="{MONO}" font-size="13" fill="{TECH}">&#8599;</text>
 </g>
-<g transform="translate(520 46) scale({s}) translate(-20 -37)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<g transform="translate(530 46) scale({s}) translate(-20 -37)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
   {''.join(portrait)}
 </g>
 """
     write("hero.svg", svg(W, h, body, ["serif", "serif-i", "sans", "mono"],
-                          "Chaitanya Harinkhede. Python & AI/ML Developer (MCA '26). I build offline LLM, OCR & Streamlit apps, backed by 3+ years in MIS & data reporting."))
+                          "Chaitanya Harinkhede. Building AI & local LLM tools. I build offline LLM apps, TF-IDF assistants, and local-first Python & Streamlit tools."))
 
 
 # ---- 2 · world tiles ----------------------------------------------------------
@@ -408,9 +408,9 @@ if __name__ == "__main__":
     data = json.load(open(DATA, encoding="utf-8"))
     hero()
     tile("build", "BUILD", TECH, "#ffffff", "3", "AI apps",
-         "Offline LLM, TF-IDF runbooks & Streamlit support tools.", 3.1, 0)
-    tile("brand", "DATA", STUDIO, "#ffffff", "3+", "yrs MIS",
-         "Sales coordination, procurement & operational data reporting.", 3.35, 1)
+         "Offline LLMs, TF-IDF runbooks & Streamlit tools.", 3.1, 0)
+    tile("brand", "STACK", STUDIO, "#ffffff", "100%", "Python",
+         "Local inference, OCR, NLP & structured Gemini API.", 3.35, 1)
     tile("learn", "LIVE", LEARN, INK, "1", "web app",
          "L1/L2 troubleshooting assistant deployed on Streamlit.", 3.6, 2)
     activity(data)
